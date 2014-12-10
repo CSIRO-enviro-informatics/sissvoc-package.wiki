@@ -10,14 +10,19 @@ Welcome to the sissvoc-package wiki!
   1. Download and install pre-requisites for Docker-fuseki: [Docker-fuseki pre-requisites](Docker-fuseki https://github.com/CSIRO-enviro-informatics/docker-fuseki) 
    * To install Docker use this link: [Docker installation](https://docs.docker.com/installation/#installation)
    * To install Git use this link: [Git installation](http://git-scm.com/download/linux)
-  2. Deploy/install Docker
+  2. Deploy/install Docker fuseki
    * Clone this repo.
      1. From your terminal use the command `git clone https://github.com/CSIRO-enviro-informatics/docker-fuseki.git `
        * Success will show this: ![alt text](http://i.imgur.com/HYSRJOM.png "Successful clone")
-   * In the same directory **Build** with the command: ` sudo ./build.sh `
+   * Navigate in to the docker-fuseki dir with ` cd docker-fuseki/ `
 
-   * & **Run** with the command: ` sudo ./run.sh `
-       * Success will show: ![alt text](http://i.imgur.com/HYSRJOM.png "Successful run")
+   * In that docker-fuseki directory **Build** with the command: ` sudo ./build.sh `
+
+   * & **Run** with the command: ` sudo ./run.sh ` (**The first time may return an error, if this is the case then run it again**)
+       * Success will show: ![alt text](http://i.imgur.com/HmxDTPA.png "Successful run")
+   * To double check success use the command ` sudo docker ps ` and this should return:
+       * ![alt text](http://i.imgur.com/axZN8vF.png "Successful")
+
 #### 2.
 
 #### 3. Run package-sissvoc-vanilla--no-build.sh
