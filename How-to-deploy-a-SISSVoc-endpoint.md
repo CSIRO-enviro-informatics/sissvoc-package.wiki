@@ -29,10 +29,19 @@ Welcome to the sissvoc-package wiki!
 
    * & **Run** with the command: ` sudo ./run.sh ` (**The first time may return an error, if this is the case then run it again**)
        * Success will show: ![alt text](http://i.imgur.com/HmxDTPA.png "Successful run")
-   * To double check success use the command ` sudo docker ps ` and this should return:
+   * To check success use the command ` sudo docker ps ` and this should return:
        * ![alt text](http://i.imgur.com/axZN8vF.png "Successful")
 
 #### 3. Find the SPARQL end point URL and add the .ttl file of your vocabulary to the docker-fuseki config dir
+1. After running ` sudo docker ps ` you will be displayed with the following: ![alt text](http://i.imgur.com/8phHTda.png "copy the port number in")
+
+2.Take note of the port number and then in your browser visit the URL ` http://localhost:**YOUR PORT NUMBER**/ ` for example http://localhost:49172/.
+
+3. You will be displayed with this page: ![alt text](http://i.imgur.com/am6ohV4.png "Click the SPARQL query form")
+   * Select the SPARQL query form
+   * Then run a basic SPARQL query
+   * ![alt text](http://i.imgur.com/am6ohV4.png "Run a basic SPARQL query")
+   * Take note of the URL of this new page.
 
 #### 4. Create the (You the Choose Name)-config.properties file and place it in the correct directory.
 1. Navigate to the configs dir in the sissvoc master package (` ~/......./sissvoc-package-master/configs `) using the `cd` command from the terminal.
