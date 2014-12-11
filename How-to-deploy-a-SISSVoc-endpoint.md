@@ -4,14 +4,18 @@ Welcome to the sissvoc-package wiki!
 <br />
 
 ### Pre-requisites
- * A SPARQL enpoint (example: [Docker-fuseki](https://github.com/CSIRO-enviro-informatics/docker-fuseki) )
+<br />
  * SISSVoc:  https://github.com/CSIRO-enviro-informatics/sissvoc-package
-
+ * A SPARQL enpoint (example: [Docker-fuseki](https://github.com/CSIRO-enviro-informatics/docker-fuseki) )
 
 
 ## Steps for deployment with Linux
 <br />
-#### 1. Set up a SPARQL endpoint (for this demo we will be using Docker-fuseki)
+#### 1. Deploy SISSVOC
+1. Follow instructions from this link if you haven't done already
+  *  https://github.com/CSIRO-enviro-informatics/sissvoc-package
+
+#### 2. Set up a SPARQL endpoint (for this demo we will be using Docker-fuseki)
   1. Download and install pre-requisites for Docker-fuseki: [Docker-fuseki pre-requisites](Docker-fuseki https://github.com/CSIRO-enviro-informatics/docker-fuseki) 
    * To install Docker use this link: [Docker installation](https://docs.docker.com/installation/#installation)
    * To install Git use this link: [Git installation](http://git-scm.com/download/linux)
@@ -28,12 +32,7 @@ Welcome to the sissvoc-package wiki!
    * To double check success use the command ` sudo docker ps ` and this should return:
        * ![alt text](http://i.imgur.com/axZN8vF.png "Successful")
 
-#### 2. Find the SPARQL end point URL and add the .ttl file of your vocabulary to the docker-fuseki config dir
-
-
-#### 3. Deploy SISSVOC
-1. Follow instructions from this link if you haven't done already
-  *  https://github.com/CSIRO-enviro-informatics/sissvoc-package
+#### 3. Find the SPARQL end point URL and add the .ttl file of your vocabulary to the docker-fuseki config dir
 
 #### 4. Create the (You the Choose Name)-config.properties file and place it in the correct directory.
 1. Navigate to the configs dir in the sissvoc master package (` ~/......./sissvoc-package-master/configs `) using the `cd` command from the terminal.
