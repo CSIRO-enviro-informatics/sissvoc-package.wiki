@@ -35,7 +35,7 @@ Welcome to the sissvoc-package wiki!
 1. Follow instructions from this link if you haven't done already
   *  https://github.com/CSIRO-enviro-informatics/sissvoc-package
 
-#### 4. Create the (You the Choose Name)-config.properties file and place it in the correct dir.
+#### 4. Create the (You the Choose Name)-config.properties file and place it in the correct directory.
 1. Navigate to the configs dir in the sissvoc master package (` ~/......./sissvoc-package-master/configs `) using the `cd` command from the terminal.
 
 2. Copy the ` default-config.properties ` 
