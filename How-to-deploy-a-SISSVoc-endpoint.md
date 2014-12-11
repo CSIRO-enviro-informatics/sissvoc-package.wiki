@@ -60,7 +60,7 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
    * Take note of the URL of this new page.
 <br />
 
-#### 4. Create the (You the Choose Name)-config.properties file and place it in the correct directory.
+#### 4. Create the (You Choose the Name)-config.properties file and place it in the correct directory.
 1. Navigate to the configs dir in the sissvoc master package (` ~/......./sissvoc-package-master/configs `) using the `cd` command from the terminal.
 
 2. Copy the ` default-config.properties ` 
@@ -72,7 +72,7 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
   1. Open the ` .properties ` file which you named.
      * To open with vim use the command ` vim **name of your file**-config.properties `
 
-  2. Edit the required information (note: the SPARQL endpoint is the most important)
+  2. Edit the required information (note: the SPARQL endpoint is the most important and you will have this from **Step 3**)
      * ![alt text](http://i.imgur.com/mPQnBok.png "The .properties file in vim")
      * For vim use :wq to write and quit in vi/vim
 <br />
