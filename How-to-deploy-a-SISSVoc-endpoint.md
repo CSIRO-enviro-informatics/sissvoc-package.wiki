@@ -31,13 +31,21 @@ last edit - 11/12/2014
 
 * **IMPORTANT** 
 We must edit the config.ttl file so that running Docker-fuseki will reflect our dataset.  
-     1. Nativate to the ` ~/ ..... /sissvoc-package-master/docker-fuseki/config$ dir
+     1. Nativate to the ` ~/ ..... /sissvoc-package-master/docker-fuseki/config$ dir `
 
      2. Open the config.ttl file with a text editor (In our case we will be using vim, other options include vi and nano). The command to open with vim is ` vim config.ttl `.
 
-     3. The following lines need to be created
+     3. The following lines need to be added
 
-   * **CONTINUE**
+   * ![alt text](http://i.imgur.com/LwRPdue.png "Step 1")
+   
+   * ![alt text](http:// "Step 2")
+
+   * ![alt text](http:// "Step 3")
+   
+   * ![alt text](http:// "Step 4")
+
+* **CONTINUE**
 
    * Navigate in to the docker-fuseki dir with ` cd docker-fuseki/ `
 
