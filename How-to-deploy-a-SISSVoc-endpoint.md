@@ -4,7 +4,8 @@ While this process may be long the first time around it will surely speed up aft
 
 last edit - 11/12/2014
 
-## Here we will learn how to deploy a vocabulary with SISSVoc![alt text](http://i.imgur.com/llD3KFb.jpg "CSIRO")
+## Here we will learn how to deploy a vocabulary with SISSVoc
+![alt text](http://i.imgur.com/llD3KFb.jpg "CSIRO")
 
 <br />
 
@@ -15,8 +16,8 @@ last edit - 11/12/2014
 
 ## Steps for deployment with Linux
 <br />
-#### 1. Deploy SISSVOC
-1. Follow instructions from this link if you haven't done already
+#### 1. Deploy/install SISSVOC
+1. Follow instructions from this link if you haven't done already (no need to deploy sissvoc.war yet, we will do this later)
   *  https://github.com/CSIRO-enviro-informatics/sissvoc-package
 <br />
 
