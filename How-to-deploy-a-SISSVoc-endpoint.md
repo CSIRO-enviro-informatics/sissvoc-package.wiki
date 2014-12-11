@@ -92,7 +92,10 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
 #### 5. Edit the `package-sissvoc-vanilla--no-build.sh` script to include your vocabulary
 1. Access the package-sissvoc-vanilla--no-build.sh script using a text editor. As an example you can use vim ( from the terninal in the sissvoc-package-master directory use the command` vim package-sissvoc-vanilla--no-build.sh ` )
 
-2. Copy one of the lines of th
+2. You will need to add and edit the two following lines:
+     * ![alt text](http://i.imgur.com/BzawcXp.png "The package-sissvoc-vanilla--no-build.sh in vim")
+
+     * We suggest you copy and paste from the lines above then just edit the lines to save time. **Please note that the paths and names must be correct**. In this example we used agift as an example.
 <br />
 
 #### 6. Run package-sissvoc-vanilla--no-build.sh
