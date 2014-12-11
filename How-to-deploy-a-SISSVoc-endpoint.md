@@ -41,7 +41,7 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
    
    * To save time copy the service 1 information and paste it below.  Then make the following changes:
 
-   * ![alt text](http://i.imgur.com/QgpmTqD.png "Step 2, 3 and 4")
+   * ![alt text](http://i.imgur.com/VCBIzLE.png "Step 2, 3 and 4")
    
 
 * **CONTINUE**
