@@ -31,19 +31,18 @@ last edit - 11/12/2014
 
 * **IMPORTANT** 
 We must edit the config.ttl file so that running Docker-fuseki will reflect our dataset.  
-     1. Nativate to the ` ~/ ..... /sissvoc-package-master/docker-fuseki/config$ dir `
+     1. Navigate to the ` ~/ ..... /sissvoc-package-master/docker-fuseki/config$ dir `
 
      2. Open the config.ttl file with a text editor (In our case we will be using vim, other options include vi and nano). The command to open with vim is ` vim config.ttl `.
 
-     3. The following lines need to be added
+     3. The **following** lines need to be added
 
    * ![alt text](http://i.imgur.com/LwRPdue.png "Step 1")
    
-   * ![alt text](http:// "Step 2")
+   * To save time copy the service 1 information and paste it below.  Then make the following changes:
 
-   * ![alt text](http:// "Step 3")
+   * ![alt text](http://i.imgur.com/QgpmTqD.png "Step 2, 3 and 4")
    
-   * ![alt text](http:// "Step 4")
 
 * **CONTINUE**
 
@@ -70,7 +69,7 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
 
    * ![alt text](http://i.imgur.com/HyfGzMh.png "Run a basic SPARQL query")
 
-   * Take note of the URL of this new page.
+   * Take note of the URL of this new page.  The SPARQL endpoint URL will be the whole URL up until ` query/ `.
 <br />
 
 #### 4. Create the (You Choose the Name)-config.properties file and place it in the correct directory.
