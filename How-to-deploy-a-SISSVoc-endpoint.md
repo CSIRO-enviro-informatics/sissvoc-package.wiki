@@ -28,13 +28,18 @@ last edit - 11/12/2014
    * Clone this repo.
      1. From your terminal use the command `git clone https://github.com/CSIRO-enviro-informatics/docker-fuseki.git `
        * Success will show this: ![alt text](http://i.imgur.com/HYSRJOM.png "Successful clone")
-   * Navigate in to the docker-fuseki dir with ` cd docker-fuseki/ `
 
 * **IMPORTANT** 
 We must edit the config.ttl file so that running Docker-fuseki will reflect our dataset.  
      1. Nativate to the ` ~/ ..... /sissvoc-package-master/docker-fuseki/config$ dir
+
      2. Open the config.ttl file with a text editor (In our case we will be using vim, other options include vi and nano). The command to open with vim is ` vim config.ttl `.
+
      3. The following lines need to be created
+
+   * **CONTINUE**
+
+   * Navigate in to the docker-fuseki dir with ` cd docker-fuseki/ `
 
    * In that docker-fuseki directory **Build** with the command: ` sudo ./build.sh `
 
