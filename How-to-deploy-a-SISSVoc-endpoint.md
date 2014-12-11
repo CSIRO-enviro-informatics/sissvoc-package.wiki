@@ -1,9 +1,9 @@
 Welcome to the sissvoc-package wiki!
-## Here we will learn how to add new endpoints.
+## Here we will learn how to add new endpoints.![alt text](http://i.imgur.com/llD3KFb.jpg "CSIRO")
 
 ### Pre-requisites
  * A SPARQL enpoint (example: [Docker-fuseki](https://github.com/CSIRO-enviro-informatics/docker-fuseki) )
- * 
+ * SISSVoc:  https://github.com/CSIRO-enviro-informatics/sissvoc-package
 
 ## Steps for deployment with Linux
 #### 1. Set up a SPARQL endpoint (For this demo we will be using Docker-fuseki)
@@ -23,9 +23,29 @@ Welcome to the sissvoc-package wiki!
    * To double check success use the command ` sudo docker ps ` and this should return:
        * ![alt text](http://i.imgur.com/axZN8vF.png "Successful")
 
-#### 2.
+#### 2. Deploy SISSVOC
+1. Follow instructions from this link if you haven't done already
+  *  https://github.com/CSIRO-enviro-informatics/sissvoc-package
 
-#### 3. Run package-sissvoc-vanilla--no-build.sh
+#### 3. 
+
+#### 4. set up agift-config.properties and place it in 
+1. Navigate to the configs dir from the sissvoc master package (` ~/......./sissvoc-package-master/configs `) using the `cd` command from the terminal.
+
+2. Copy the default
+
+3. Copy and edit the ` default-config.properties ` file using a text editor to reflect your SPARQL endpoint and vocabulary. In our example we will use vim (may need to install).
+  1.use the command `cp default-config.properties ~/(**replace path**)/sissvoc-package-master/configs/(**name your file**)-config.properties`
+     * You should now have a third ` .properties ` file which you named.
+
+  2. Open the ` .properties ` file which you named.
+     * To open with vim use the command ` vim **name of your file**-config.properties `
+
+  3. Edit the required information (note: the SPARQL endpoint is the most important)
+     * ![alt text](http://i.imgur.com/mPQnBok.png "The .properties file in vim")
+     * For vim use :wq to write and quit in vi/vim
+
+#### 5. Run package-sissvoc-vanilla--no-build.sh
 1. When in the sissvoc-package-master directory (see below, note path may not be the same for you), from the terminal use the command `bash package-sissvoc-vanilla--no-build.sh`
   * ![alt text](http://i.imgur.com/TBfUIwM.png "ls of the sissvoc-package-master dir")
 
@@ -34,7 +54,7 @@ Welcome to the sissvoc-package wiki!
 
 3. This will create a .war file called `sissvoc.war` in the sissvoc-package-master directory that includes your vocabulary information.
 
-#### 4. Deploy sissvoc.war locally with jetty-runner
+#### 6. Deploy sissvoc.war locally with jetty-runner
 1. From the terminal enter `java -jar jar/jetty-runner.jar --path /sissvoc sissvoc.war`
 
   1. **Optional**: (The jetty-runner automatically sets the localhost location to 8080, this can be changed. [Read here for more info](http://www.eclipse.org/jetty/documentation/current/runner.html))
@@ -48,5 +68,5 @@ Welcome to the sissvoc-package wiki!
   3. A successful set up will display your vocabulary with SISSVoc.
     * ![alt text](http://i.imgur.com/YiYVIk4.png "Successful SISSVoc deployment of the AGIFT vocabulary")
 
-#### 5. **DONE**
+#### 7. **DONE**
 1. Congratulations!
