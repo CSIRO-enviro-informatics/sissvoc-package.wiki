@@ -47,7 +47,7 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
 
 * **CONTINUE**
 
-   * Navigate in to the docker-fuseki dir with ` cd docker-fuseki/ `
+   * Navigate in to the docker-fuseki dir with ` cd ~/ ..... /docker-fuseki/ `
 
    * In that docker-fuseki directory **Build** with the command: ` sudo ./build.sh `
 
