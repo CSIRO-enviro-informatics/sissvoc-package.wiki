@@ -28,7 +28,8 @@ Welcome to the sissvoc-package wiki!
    * To double check success use the command ` sudo docker ps ` and this should return:
        * ![alt text](http://i.imgur.com/axZN8vF.png "Successful")
 
-#### 2. Find the SPARQL end point URL and the 
+#### 2. Find the SPARQL end point URL and add the .ttl file of your vocabulary to the docker-fuseki config dir
+
 
 #### 3. Deploy SISSVOC
 1. Follow instructions from this link if you haven't done already
@@ -54,8 +55,8 @@ Welcome to the sissvoc-package wiki!
 1. When in the sissvoc-package-master directory (see below, note path may not be the same for you), from the terminal use the command `bash package-sissvoc-vanilla--no-build.sh`
   * ![alt text](http://i.imgur.com/TBfUIwM.png "ls of the sissvoc-package-master dir")
 
-2. A successful run should return the following: 
-  * ![alt text](http://i.imgur.com/TBfUIwM.png "A successful run of the no build script")
+2. A successful run should return the following last two lines: 
+  * ![alt text](http://i.imgur.com/zWiRNob.png "A successful run of the no build script")
 
 3. This will create a .war file called `sissvoc.war` in the sissvoc-package-master directory that includes your vocabulary information.
 
