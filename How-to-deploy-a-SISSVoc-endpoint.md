@@ -1,12 +1,17 @@
 Welcome to the sissvoc-package wiki!
-## Here we will learn how to add new endpoints.![alt text](http://i.imgur.com/llD3KFb.jpg "CSIRO")
+
+## Here we will learn how to deploy a vocabulary with SISSVoc![alt text](http://i.imgur.com/llD3KFb.jpg "CSIRO")
+<br />
 
 ### Pre-requisites
  * A SPARQL enpoint (example: [Docker-fuseki](https://github.com/CSIRO-enviro-informatics/docker-fuseki) )
  * SISSVoc:  https://github.com/CSIRO-enviro-informatics/sissvoc-package
 
+
+
 ## Steps for deployment with Linux
-#### 1. Set up a SPARQL endpoint (For this demo we will be using Docker-fuseki)
+<br />
+#### 1. Set up a SPARQL endpoint (for this demo we will be using Docker-fuseki)
   1. Download and install pre-requisites for Docker-fuseki: [Docker-fuseki pre-requisites](Docker-fuseki https://github.com/CSIRO-enviro-informatics/docker-fuseki) 
    * To install Docker use this link: [Docker installation](https://docs.docker.com/installation/#installation)
    * To install Git use this link: [Git installation](http://git-scm.com/download/linux)
@@ -23,25 +28,25 @@ Welcome to the sissvoc-package wiki!
    * To double check success use the command ` sudo docker ps ` and this should return:
        * ![alt text](http://i.imgur.com/axZN8vF.png "Successful")
 
-#### 2. Deploy SISSVOC
+#### 2. Find the SPARQL end point URL and the 
+
+#### 3. Deploy SISSVOC
 1. Follow instructions from this link if you haven't done already
   *  https://github.com/CSIRO-enviro-informatics/sissvoc-package
 
-#### 3. 
+#### 4. Create the (You the Choose Name)-config.properties file and place it in the correct dir.
+1. Navigate to the configs dir in the sissvoc master package (` ~/......./sissvoc-package-master/configs `) using the `cd` command from the terminal.
 
-#### 4. set up agift-config.properties and place it in 
-1. Navigate to the configs dir from the sissvoc master package (` ~/......./sissvoc-package-master/configs `) using the `cd` command from the terminal.
-
-2. Copy the default
-
-3. Copy and edit the ` default-config.properties ` file using a text editor to reflect your SPARQL endpoint and vocabulary. In our example we will use vim (may need to install).
-  1.use the command `cp default-config.properties ~/(**replace path**)/sissvoc-package-master/configs/(**name your file**)-config.properties`
+2. Copy the ` default-config.properties ` 
+  1.Use the command `cp default-config.properties ~/(**replace path**)/sissvoc-package-master/configs/(**name your file**)-config.properties`
      * You should now have a third ` .properties ` file which you named.
 
-  2. Open the ` .properties ` file which you named.
+3. Edit the ` default-config.properties ` file using a text editor to reflect your SPARQL endpoint and vocabulary. In our example we will use vim (may need to install).
+  
+  1. Open the ` .properties ` file which you named.
      * To open with vim use the command ` vim **name of your file**-config.properties `
 
-  3. Edit the required information (note: the SPARQL endpoint is the most important)
+  2. Edit the required information (note: the SPARQL endpoint is the most important)
      * ![alt text](http://i.imgur.com/mPQnBok.png "The .properties file in vim")
      * For vim use :wq to write and quit in vi/vim
 
