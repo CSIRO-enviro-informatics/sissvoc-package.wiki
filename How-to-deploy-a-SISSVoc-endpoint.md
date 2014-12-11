@@ -19,6 +19,7 @@ last edit - 11/12/2014
 1. Follow instructions from this link if you haven't done already
   *  https://github.com/CSIRO-enviro-informatics/sissvoc-package
 <br />
+
 #### 2. Set up a SPARQL endpoint (for this demo we will be using Docker-fuseki)
   1. Download and install pre-requisites for Docker-fuseki: [Docker-fuseki pre-requisites](Docker-fuseki https://github.com/CSIRO-enviro-informatics/docker-fuseki) 
    * To install Docker use this link: [Docker installation](https://docs.docker.com/installation/#installation)
@@ -42,6 +43,7 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
    * To check success use the command ` sudo docker ps ` and this should return:
        * ![alt text](http://i.imgur.com/axZN8vF.png "Successful")
 <br />
+
 #### 3. Find the SPARQL end point URL and add the .ttl file of your vocabulary to the docker-fuseki config dir
 1. After running ` sudo docker ps ` you will be displayed with the following: ![alt text](http://i.imgur.com/8phHTda.png "copy the port number in")
 
@@ -57,6 +59,7 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
 
    * Take note of the URL of this new page.
 <br />
+
 #### 4. Create the (You the Choose Name)-config.properties file and place it in the correct directory.
 1. Navigate to the configs dir in the sissvoc master package (` ~/......./sissvoc-package-master/configs `) using the `cd` command from the terminal.
 
@@ -73,11 +76,13 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
      * ![alt text](http://i.imgur.com/mPQnBok.png "The .properties file in vim")
      * For vim use :wq to write and quit in vi/vim
 <br />
+
 #### 5. Edit the `package-sissvoc-vanilla--no-build.sh` script to include your vocabulary
 1. Access the package-sissvoc-vanilla--no-build.sh script using a text editor. As an example you can use vim ( from the terninal in the sissvoc-package-master directory use the command` vim package-sissvoc-vanilla--no-build.sh ` )
 
 2. Copy one of the lines of th
 <br />
+
 #### 6. Run package-sissvoc-vanilla--no-build.sh
 
 1. When in the sissvoc-package-master directory (see below, note path may not be the same for you), from the terminal use the command `bash package-sissvoc-vanilla--no-build.sh`
@@ -88,6 +93,7 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
 
 3. This will create a .war file called `sissvoc.war` in the sissvoc-package-master directory that includes your vocabulary information.
 <br />
+
 #### 7. Deploy sissvoc.war locally with jetty-runner
 1. From the terminal enter `java -jar jar/jetty-runner.jar --path /sissvoc sissvoc.war`
 
@@ -102,5 +108,6 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
   3. A successful set up will display your vocabulary with SISSVoc.
     * ![alt text](http://i.imgur.com/YiYVIk4.png "Successful SISSVoc deployment of the AGIFT vocabulary")
 <br />
+
 #### 8. **DONE**
 1. Congratulations!
