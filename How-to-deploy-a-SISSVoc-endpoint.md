@@ -37,10 +37,14 @@ Welcome to the sissvoc-package wiki!
 
 2.Take note of the port number and then in your browser visit the URL ` http://localhost:**YOUR PORT NUMBER**/ ` for example http://localhost:49172/.
 
-3. You will be displayed with this page: ![alt text](http://i.imgur.com/am6ohV4.png "Click the SPARQL query form")
+3. You will be displayed with this page: 
+![alt text](http://i.imgur.com/VTt02Bc.png "Click the SPARQL query form")
    * Select the SPARQL query form
+
    * Then run a basic SPARQL query
-   * ![alt text](http://i.imgur.com/am6ohV4.png "Run a basic SPARQL query")
+
+   * ![alt text](http://i.imgur.com/HyfGzMh.png "Run a basic SPARQL query")
+
    * Take note of the URL of this new page.
 
 #### 4. Create the (You the Choose Name)-config.properties file and place it in the correct directory.
