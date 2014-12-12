@@ -86,7 +86,7 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
      * To open with vim use the command ` vim **name of your file**-config.properties `
 
   2. Edit the required information (note: the SPARQL endpoint is the most important and you will have this from **Step 3**)
-     * ![alt text](http://i.imgur.com/mPQnBok.png "The .properties file in vim")
+     * ![alt text](http://i.imgur.com/rlwRkfC.png "The .properties file in vim")
      * For vim use :wq to write and quit in vi/vim
 <br />
 
