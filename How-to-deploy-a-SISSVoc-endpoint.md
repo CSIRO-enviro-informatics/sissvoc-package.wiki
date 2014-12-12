@@ -59,19 +59,18 @@ We must edit the config.ttl file so that running Docker-fuseki will reflect our 
 #### 3. Find the SPARQL end point URL and add the .ttl file of your vocabulary to the docker-fuseki config dir
 1. Copy your vocabulary.ttl file in to ` ~/ ..... /sissvoc-package-master/docker-fuseki/config$ dir ` with the name you specified in step 2 config.ttl file and path (as the example).
 
-1. After running ` sudo docker ps ` you will be displayed with the following: ![alt text](http://i.imgur.com/8phHTda.png "copy the port number in")
+2. Visit http://localhost:3030/control-panel.tpl
 
-2. Take note of the port number and then in your browser visit the URL ` http://localhost:**YOUR PORT NUMBER**/ ` for example http://localhost:49172/.
+3. When the page is displayed:
+   * Select your dataset and click "Select"
 
-3. You will be displayed with this page: 
-![alt text](http://i.imgur.com/VTt02Bc.png "Click the SPARQL query form")
-   * Select the SPARQL query form
+   * Run a basic SPARQL query:   example  - >
+       SELECT *
+       WHERE {
+         ?a ?b ?c
+       }
 
-   * Then run a basic SPARQL query
-
-   * ![alt text](http://i.imgur.com/HyfGzMh.png "Run a basic SPARQL query")
-
-   * Take note of the URL of this new page.  The SPARQL endpoint URL will be the whole URL up until ` /sparql?query `.
+   * Take note of the URL of this new page.  The SPARQL endpoint URL will be the whole URL up until ` /query `.
 <br />
 
 #### 4. Create the (You Choose the Name)-config.properties file and place it in the correct directory.
