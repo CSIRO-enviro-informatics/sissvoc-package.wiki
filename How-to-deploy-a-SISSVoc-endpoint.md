@@ -29,6 +29,7 @@ last edit - 11/12/2014
    * Clone this repo.
      1. From your terminal use the command `git clone https://github.com/CSIRO-enviro-informatics/docker-fuseki.git `
        * Success will show this: ![alt text](http://i.imgur.com/HYSRJOM.png "Successful clone")
+  3. Add your vocabulary .ttl file in to the docker-fuseki/config dir.
 
 * **IMPORTANT** 
 We must edit the config.ttl file so that running Docker-fuseki will reflect our dataset.  
