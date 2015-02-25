@@ -1,0 +1,17 @@
+The SISSVoc default-config.properties file looks like this:
+
+    [settings]
+    DEPLOYPATH=/sissvoc
+    SERVICE_TITLE=SISSVoc Default
+    SERVICE_AUTHOR=Bot
+    SERVICE_AUTHOR_EMAIL=email@none.org
+    SERVICE_HOMEPAGE=http://sissvoc.info
+    SERVICE_LABEL=SISSVoc Default service
+    SPARQL_ENDPOINT=http://www.sissvoc.info/services/pizza-skos/sparql
+    SVC_ID=default
+    SVC_PREFIX=/default
+    NAMESPACES=
+
+
+
+
